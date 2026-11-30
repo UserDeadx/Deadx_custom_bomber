@@ -92,7 +92,7 @@ SUPER_ADMIN_NAME = " @User_Deadx"
 SUPER_ADMIN_LINK = "https://t.me/User_Daedx"
 SUPER_ADMINS = [8880509347]
 
-BOT_TOKEN = "'8707927777:AAFWgY_MGNwaTxFdj2f_d7vrLkmHHwtBxNo "
+BOT_TOKEN = "8707927777:AAFWgY_MGNwaTxFdj2f_d7vrLkmHHwtBxNo"
 LOG_CHANNEL_ID = None  # Not configured yet
 
 _DATA_FILE = "blast_data.json"
